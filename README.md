@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm **Mr-Mayurpande** from **Pune, India**.<br><br>- 🔭 I’m working as **[Your Job Title/Role]**.<br>- 📚 I'm currently learning **[New Technology or Skill]**.<br>- ⚡ In my free time I **[Your Hobby or Activity]**.</p>
+<p align="left">I'm **Mr-Mayurpande** from **Pune, India**.<br><br>- 🔭 I’m working as a **student**.<br>- 📚 I'm currently learning **[New Technology or Skill]**.<br>- ⚡ In my free time I enjoy playing **Pool Ball** and **Badminton**.</p>
 
 ###
 
@@ -52,4 +52,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo" />
+</div>
+
+###
+
+<div align="center">
+  <img src="https://github.com/Mr-Mayurpande/Mr-Mayurpande/assets/38209257/3937172b-a01c-4389-9d7a-d02f74158914" alt="snake animation" />
 </div>
